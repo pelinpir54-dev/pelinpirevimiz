@@ -1,0 +1,2 @@
+# pelinpirevimiz
+Evimiz Streamlit Uygulamasi
